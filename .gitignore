@@ -1,29 +1,39 @@
-**/model.h5
-**/*.pth
-**/*.mp4
-**/*.MP4
-.git/objects/pack/tmp_pack_*
-
-__pycache__/
-data/IDDPedestrian/images/
-data/IDDPedestrian/videos/
-iddped_interface_traj_new.py
-iddped_interface_traj_old.py
+# Model files
 *.h5
 *.hdf5
 *.pth
 *.pt
 *.ckpt
+
+# Videos
 *.mp4
 *.MP4
 
+# Dataset / generated data
+*.pkl
+*.xml
+data/IDDPedestrian/images/
+data/IDDPedestrian/videos/
+
+# Python cache
 __pycache__/
 *.pyc
 
-data/IDDPedestrian/images/
-
+# Virtual environments
 .venv/
 venv/
 env/
 
+# Jupyter
 .ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary Git files
+.git/objects/pack/tmp_pack_*
+
+# Files excluded from original project
+iddped_interface_traj_new.py
+iddped_interface_traj_old.py
