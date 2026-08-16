@@ -6,5 +6,24 @@
 
 __pycache__/
 data/IDDPedestrian/images/
+data/IDDPedestrian/videos/
 iddped_interface_traj_new.py
 iddped_interface_traj_old.py
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.ckpt
+*.mp4
+*.MP4
+
+__pycache__/
+*.pyc
+
+data/IDDPedestrian/images/
+
+.venv/
+venv/
+env/
+
+.ipynb_checkpoints/
