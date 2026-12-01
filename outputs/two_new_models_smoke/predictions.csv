@@ -1,0 +1,13 @@
+model,video,pedestrian_id,observed_until_frame,forecast_frame,intent_probability_crossing,intent_prediction,intent_ground_truth,x,y,actual_x,actual_y
+Social-LSTM,gp_set_0009_vid_0001.MP4,13,923,924,0.044991,not_crossing,yes,1853.26,572.94,1801.70,570.40
+Social-LSTM,gp_set_0009_vid_0001.MP4,13,923,925,0.044991,not_crossing,yes,1853.56,573.06,1794.94,569.54
+Social-LSTM,gp_set_0009_vid_0001.MP4,13,923,926,0.044991,not_crossing,yes,1853.62,573.08,1788.18,568.69
+Social-LSTM,gp_set_0009_vid_0001.MP4,13,923,927,0.044991,not_crossing,yes,1853.67,573.11,1781.76,568.48
+Social-LSTM,gp_set_0009_vid_0001.MP4,13,923,928,0.044991,not_crossing,yes,1853.72,573.15,1775.32,568.25
+Social-LSTM,gp_set_0009_vid_0001.MP4,13,923,929,0.044991,not_crossing,yes,1853.77,573.17,1768.89,568.04
+Social-LSTM,gp_set_0009_vid_0001.MP4,13,923,930,0.044991,not_crossing,yes,1853.82,573.19,1762.46,567.82
+Social-LSTM,gp_set_0009_vid_0001.MP4,13,923,931,0.044991,not_crossing,yes,1853.86,573.20,1756.03,567.61
+Social-LSTM,gp_set_0009_vid_0001.MP4,13,923,932,0.044991,not_crossing,yes,1853.90,573.21,1744.36,568.09
+Social-LSTM,gp_set_0009_vid_0001.MP4,13,923,933,0.044991,not_crossing,yes,1853.93,573.21,1732.68,568.58
+Social-LSTM,gp_set_0009_vid_0001.MP4,13,923,934,0.044991,not_crossing,yes,1853.96,573.22,1721.01,569.07
+Social-LSTM,gp_set_0009_vid_0001.MP4,13,923,935,0.044991,not_crossing,yes,1853.98,573.21,1709.33,569.56

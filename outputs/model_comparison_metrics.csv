@@ -1,0 +1,3 @@
+test_set,fully_observed_tracks,forecast_frames_per_track,model,ADE_px,FDE_px
+gp_set_0003,471,45,linear_velocity,55.356,159.929
+gp_set_0003,471,45,stationary,102.233,250.356
